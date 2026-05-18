@@ -1,0 +1,398 @@
+{
+  "currentUser": {
+    "id": "u1",
+    "username": "kirogrammer",
+    "fullName": "Kiro Programmer",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "bio": "Full-Stack Developer 🚀\nBuilding cool stuff with React\n🔗 github.com/kirogrammer",
+    "website": "github.com/kirogrammer",
+    "followers": 1240,
+    "following": 380,
+    "postsCount": 24
+  },
+  "users": [
+    {
+      "id": "u1",
+      "username": "kirogrammer",
+      "fullName": "Kiro Programmer",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "bio": "Full-Stack Developer 🚀",
+      "followers": 1240,
+      "following": 380,
+      "postsCount": 24,
+      "hasStory": true
+    },
+    {
+      "id": "u2",
+      "username": "asilbek_dev",
+      "fullName": "Asilbek Toshmatov",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "bio": "React & Node.js enthusiast",
+      "followers": 890,
+      "following": 210,
+      "postsCount": 15,
+      "hasStory": true
+    },
+    {
+      "id": "u3",
+      "username": "malika_uz",
+      "fullName": "Malika Yusupova",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "bio": "UI/UX Designer ✨",
+      "followers": 3200,
+      "following": 150,
+      "postsCount": 42,
+      "hasStory": true
+    },
+    {
+      "id": "u4",
+      "username": "jasur_codes",
+      "fullName": "Jasur Nazarov",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "bio": "Backend wizard 🧙",
+      "followers": 560,
+      "following": 430,
+      "postsCount": 8,
+      "hasStory": false
+    },
+    {
+      "id": "u5",
+      "username": "nilufar_photo",
+      "fullName": "Nilufar Rashidova",
+      "avatar": "https://i.pravatar.cc/150?img=9",
+      "bio": "Photography & Travel 📸",
+      "followers": 12400,
+      "following": 320,
+      "postsCount": 187,
+      "hasStory": true
+    },
+    {
+      "id": "u6",
+      "username": "bobur_tech",
+      "fullName": "Bobur Xolmatov",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "bio": "DevOps & Cloud ☁️",
+      "followers": 720,
+      "following": 290,
+      "postsCount": 31,
+      "hasStory": true
+    },
+    {
+      "id": "u7",
+      "username": "zulfiya_art",
+      "fullName": "Zulfiya Karimova",
+      "avatar": "https://i.pravatar.cc/150?img=10",
+      "bio": "Digital Artist 🎨",
+      "followers": 5600,
+      "following": 180,
+      "postsCount": 93,
+      "hasStory": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1",
+      "userId": "u2",
+      "username": "asilbek_dev",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "image": "https://picsum.photos/seed/story1/400/700",
+      "seen": false
+    },
+    {
+      "id": "s2",
+      "userId": "u3",
+      "username": "malika_uz",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "image": "https://picsum.photos/seed/story2/400/700",
+      "seen": false
+    },
+    {
+      "id": "s3",
+      "userId": "u5",
+      "username": "nilufar_photo",
+      "avatar": "https://i.pravatar.cc/150?img=9",
+      "image": "https://picsum.photos/seed/story3/400/700",
+      "seen": false
+    },
+    {
+      "id": "s4",
+      "userId": "u6",
+      "username": "bobur_tech",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "image": "https://picsum.photos/seed/story4/400/700",
+      "seen": true
+    },
+    {
+      "id": "s5",
+      "userId": "u7",
+      "username": "zulfiya_art",
+      "avatar": "https://i.pravatar.cc/150?img=10",
+      "image": "https://picsum.photos/seed/story5/400/700",
+      "seen": false
+    },
+    {
+      "id": "s6",
+      "userId": "u4",
+      "username": "jasur_codes",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "image": "https://picsum.photos/seed/story6/400/700",
+      "seen": false
+    }
+  ],
+  "posts": [
+    {
+      "id": "p0a",
+      "userId": "u1",
+      "username": "kirogrammer",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/seed/kiro1/600/600",
+      "caption": "KiroGram loyihasi tayyor! 🚀 React + Tailwind CSS bilan qurilgan #react #webdev #kirogrammer",
+      "location": "Toshkent IT Park",
+      "likes": 412,
+      "liked": false,
+      "saved": false,
+      "timestamp": "2025-05-18T09:00:00Z",
+      "comments": [
+        { "id": "ck1", "userId": "u2", "username": "asilbek_dev", "avatar": "https://i.pravatar.cc/150?img=2", "text": "Zo'r loyiha! 🔥", "timestamp": "2025-05-18T09:30:00Z" },
+        { "id": "ck2", "userId": "u3", "username": "malika_uz", "avatar": "https://i.pravatar.cc/150?img=5", "text": "Juda chiroyli dizayn!", "timestamp": "2025-05-18T10:00:00Z" }
+      ]
+    },
+    {
+      "id": "p0b",
+      "userId": "u1",
+      "username": "kirogrammer",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/seed/kiro2/600/600",
+      "caption": "Coding life 💻☕ Har kuni yangi narsa o'rganish — eng yaxshi investitsiya #coding #developer",
+      "location": "Home Office",
+      "likes": 287,
+      "liked": false,
+      "saved": false,
+      "timestamp": "2025-05-17T14:00:00Z",
+      "comments": [
+        { "id": "ck3", "userId": "u5", "username": "nilufar_photo", "avatar": "https://i.pravatar.cc/150?img=9", "text": "Motivatsiya uchun rahmat! 💪", "timestamp": "2025-05-17T15:00:00Z" }
+      ]
+    },
+    {
+      "id": "p0c",
+      "userId": "u1",
+      "username": "kirogrammer",
+      "avatar": "https://i.pravatar.cc/150?img=1",
+      "image": "https://picsum.photos/seed/kiro3/600/600",
+      "caption": "Toshkent kechalari 🌃 Shahar hech qachon uxlamaydi #toshkent #nightlife #city",
+      "location": "Toshkent, O'zbekiston",
+      "likes": 534,
+      "liked": false,
+      "saved": false,
+      "timestamp": "2025-05-16T20:00:00Z",
+      "comments": []
+    },
+    {
+      "id": "p1",
+      "userId": "u3",
+      "username": "malika_uz",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "image": "https://picsum.photos/seed/post1/600/600",
+      "caption": "Toshkentning go'zal kechalari 🌃 #toshkent #night #photography",
+      "location": "Toshkent, O'zbekiston",
+      "likes": 342,
+      "liked": false,
+      "saved": false,
+      "timestamp": "2025-05-17T20:30:00Z",
+      "comments": [
+        { "id": "c1", "userId": "u2", "username": "asilbek_dev", "avatar": "https://i.pravatar.cc/150?img=2", "text": "Juda chiroyli! 😍", "timestamp": "2025-05-17T21:00:00Z" },
+        { "id": "c2", "userId": "u5", "username": "nilufar_photo", "avatar": "https://i.pravatar.cc/150?img=9", "text": "Qaysi kamera bilan oldingiz?", "timestamp": "2025-05-17T21:30:00Z" },
+        { "id": "c3", "userId": "u6", "username": "bobur_tech", "avatar": "https://i.pravatar.cc/150?img=4", "text": "Wow, amazing shot! 🔥", "timestamp": "2025-05-17T22:00:00Z" }
+      ]
+    },
+    {
+      "id": "p2",
+      "userId": "u5",
+      "username": "nilufar_photo",
+      "avatar": "https://i.pravatar.cc/150?img=9",
+      "image": "https://picsum.photos/seed/post2/600/600",
+      "caption": "Samarqand safari 🕌 Registon maydoni — tarix va go'zallik birlashgan joy. #samarqand #registon #uzbekistan",
+      "location": "Samarqand, O'zbekiston",
+      "likes": 1204,
+      "liked": false,
+      "saved": false,
+      "timestamp": "2025-05-17T15:00:00Z",
+      "comments": [
+        { "id": "c4", "userId": "u1", "username": "kirogrammer", "avatar": "https://i.pravatar.cc/150?img=1", "text": "Qanday go'zal joy! 🌟", "timestamp": "2025-05-17T16:00:00Z" },
+        { "id": "c5", "userId": "u3", "username": "malika_uz", "avatar": "https://i.pravatar.cc/150?img=5", "text": "Men ham bormoqchiman! ✈️", "timestamp": "2025-05-17T17:00:00Z" }
+      ]
+    },
+    {
+      "id": "p3",
+      "userId": "u2",
+      "username": "asilbek_dev",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "image": "https://picsum.photos/seed/post3/600/600",
+      "caption": "Yangi loyiha ustida ishlayapman 💻 React + TypeScript = ❤️ #coding #react #developer",
+      "location": "Toshkent IT Park",
+      "likes": 89,
+      "liked": true,
+      "saved": false,
+      "timestamp": "2025-05-17T10:00:00Z",
+      "comments": [
+        { "id": "c6", "userId": "u4", "username": "jasur_codes", "avatar": "https://i.pravatar.cc/150?img=3", "text": "TypeScript zo'r tanlov! 👍", "timestamp": "2025-05-17T11:00:00Z" }
+      ]
+    },
+    {
+      "id": "p4",
+      "userId": "u7",
+      "username": "zulfiya_art",
+      "avatar": "https://i.pravatar.cc/150?img=10",
+      "image": "https://picsum.photos/seed/post4/600/600",
+      "caption": "Yangi rasm seriyasi 🎨 Raqamli san'at dunyosi cheksiz! #digitalart #art #creative",
+      "location": "Art Studio, Toshkent",
+      "likes": 567,
+      "liked": false,
+      "saved": true,
+      "timestamp": "2025-05-16T18:00:00Z",
+      "comments": [
+        { "id": "c7", "userId": "u3", "username": "malika_uz", "avatar": "https://i.pravatar.cc/150?img=5", "text": "Siz haqiqiy rassomisiz! 🎭", "timestamp": "2025-05-16T19:00:00Z" },
+        { "id": "c8", "userId": "u1", "username": "kirogrammer", "avatar": "https://i.pravatar.cc/150?img=1", "text": "Incredible work! 🔥", "timestamp": "2025-05-16T20:00:00Z" }
+      ]
+    },
+    {
+      "id": "p5",
+      "userId": "u6",
+      "username": "bobur_tech",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "image": "https://picsum.photos/seed/post5/600/600",
+      "caption": "Kubernetes cluster deploy qildim ☁️ DevOps hayoti shu! #devops #kubernetes #cloud",
+      "location": "Remote Work",
+      "likes": 234,
+      "liked": false,
+      "saved": false,
+      "timestamp": "2025-05-16T12:00:00Z",
+      "comments": [
+        { "id": "c9", "userId": "u2", "username": "asilbek_dev", "avatar": "https://i.pravatar.cc/150?img=2", "text": "K8s zo'r! Qanday qildingiz?", "timestamp": "2025-05-16T13:00:00Z" }
+      ]
+    },
+    {
+      "id": "p6",
+      "userId": "u4",
+      "username": "jasur_codes",
+      "avatar": "https://i.pravatar.cc/150?img=3",
+      "image": "https://picsum.photos/seed/post6/600/600",
+      "caption": "Node.js + PostgreSQL — backend stack 🛠️ #nodejs #postgresql #backend",
+      "location": "Toshkent",
+      "likes": 156,
+      "liked": false,
+      "saved": false,
+      "timestamp": "2025-05-15T09:00:00Z",
+      "comments": []
+    }
+  ],
+  "reels": [
+    {
+      "id": "r1",
+      "userId": "u3",
+      "username": "malika_uz",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "thumbnail": "https://picsum.photos/seed/reel1/400/700",
+      "caption": "Toshkent ko'chalari 🌆 #toshkent #city #vibes",
+      "likes": 4521,
+      "liked": false,
+      "comments": 234,
+      "audio": "Original Audio - malika_uz"
+    },
+    {
+      "id": "r2",
+      "userId": "u5",
+      "username": "nilufar_photo",
+      "avatar": "https://i.pravatar.cc/150?img=9",
+      "video": "https://www.w3schools.com/html/movie.mp4",
+      "thumbnail": "https://picsum.photos/seed/reel2/400/700",
+      "caption": "Samarqand sunset 🌅 #travel #uzbekistan #sunset",
+      "likes": 8930,
+      "liked": false,
+      "comments": 567,
+      "audio": "Trending Sound 🎵"
+    },
+    {
+      "id": "r3",
+      "userId": "u7",
+      "username": "zulfiya_art",
+      "avatar": "https://i.pravatar.cc/150?img=10",
+      "video": "https://www.w3schools.com/html/mov_bbb.mp4",
+      "thumbnail": "https://picsum.photos/seed/reel3/400/700",
+      "caption": "Art process video 🎨 #art #digitalart #process",
+      "likes": 12400,
+      "liked": true,
+      "comments": 890,
+      "audio": "Lo-fi Beats 🎶"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "userId": "u2",
+      "username": "asilbek_dev",
+      "avatar": "https://i.pravatar.cc/150?img=2",
+      "lastMessage": "Loyiha qanday ketayapti?",
+      "lastMessageTime": "2025-05-17T22:00:00Z",
+      "unread": 2,
+      "chat": [
+        { "id": "msg1", "senderId": "u2", "text": "Salom! Qalaysan?", "timestamp": "2025-05-17T20:00:00Z" },
+        { "id": "msg2", "senderId": "u1", "text": "Yaxshi, rahmat! Sen-chi?", "timestamp": "2025-05-17T20:05:00Z" },
+        { "id": "msg3", "senderId": "u2", "text": "Men ham yaxshi. Loyiha qanday ketayapti?", "timestamp": "2025-05-17T22:00:00Z" }
+      ]
+    },
+    {
+      "id": "m2",
+      "userId": "u3",
+      "username": "malika_uz",
+      "avatar": "https://i.pravatar.cc/150?img=5",
+      "lastMessage": "Yangi dizayn tayyor! 🎨",
+      "lastMessageTime": "2025-05-17T18:30:00Z",
+      "unread": 0,
+      "chat": [
+        { "id": "msg4", "senderId": "u3", "text": "Salom! Yangi dizayn tayyor! 🎨", "timestamp": "2025-05-17T18:30:00Z" },
+        { "id": "msg5", "senderId": "u1", "text": "Wow, ko'rsating!", "timestamp": "2025-05-17T18:35:00Z" }
+      ]
+    },
+    {
+      "id": "m3",
+      "userId": "u5",
+      "username": "nilufar_photo",
+      "avatar": "https://i.pravatar.cc/150?img=9",
+      "lastMessage": "Rasm juda chiroyli chiqdi!",
+      "lastMessageTime": "2025-05-16T14:00:00Z",
+      "unread": 1,
+      "chat": [
+        { "id": "msg6", "senderId": "u5", "text": "Rasm juda chiroyli chiqdi!", "timestamp": "2025-05-16T14:00:00Z" }
+      ]
+    },
+    {
+      "id": "m4",
+      "userId": "u6",
+      "username": "bobur_tech",
+      "avatar": "https://i.pravatar.cc/150?img=4",
+      "lastMessage": "Deploy muvaffaqiyatli! ✅",
+      "lastMessageTime": "2025-05-15T10:00:00Z",
+      "unread": 0,
+      "chat": [
+        { "id": "msg7", "senderId": "u6", "text": "Deploy muvaffaqiyatli! ✅", "timestamp": "2025-05-15T10:00:00Z" },
+        { "id": "msg8", "senderId": "u1", "text": "Ajoyib! Tabriklayman 🎉", "timestamp": "2025-05-15T10:10:00Z" }
+      ]
+    }
+  ],
+  "exploreImages": [
+    { "id": "e1", "image": "https://picsum.photos/seed/exp1/300/300", "likes": 234, "comments": 12, "large": true },
+    { "id": "e2", "image": "https://picsum.photos/seed/exp2/300/300", "likes": 567, "comments": 34 },
+    { "id": "e3", "image": "https://picsum.photos/seed/exp3/300/300", "likes": 89, "comments": 5 },
+    { "id": "e4", "image": "https://picsum.photos/seed/exp4/300/300", "likes": 1204, "comments": 78, "large": true },
+    { "id": "e5", "image": "https://picsum.photos/seed/exp5/300/300", "likes": 345, "comments": 23 },
+    { "id": "e6", "image": "https://picsum.photos/seed/exp6/300/300", "likes": 678, "comments": 45 },
+    { "id": "e7", "image": "https://picsum.photos/seed/exp7/300/300", "likes": 123, "comments": 8 },
+    { "id": "e8", "image": "https://picsum.photos/seed/exp8/300/300", "likes": 890, "comments": 56, "large": true },
+    { "id": "e9", "image": "https://picsum.photos/seed/exp9/300/300", "likes": 456, "comments": 29 },
+    { "id": "e10", "image": "https://picsum.photos/seed/exp10/300/300", "likes": 234, "comments": 15 },
+    { "id": "e11", "image": "https://picsum.photos/seed/exp11/300/300", "likes": 789, "comments": 67 },
+    { "id": "e12", "image": "https://picsum.photos/seed/exp12/300/300", "likes": 321, "comments": 19 }
+  ]
+}
